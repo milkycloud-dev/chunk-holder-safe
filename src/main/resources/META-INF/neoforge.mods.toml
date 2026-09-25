@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="chunkholdersafe"
+version="1.0.0"
+displayName="ChunkHolder Safe"
+authors="milkycloud-dev"
+logoFile="chunkholdersafe_icon.png"
+displayURL="https://github.com/milkycloud-dev/chunk-holder-safe"
+description='''
+Soft-guards ChunkMap.acquireGeneration when ChunkHolder is null (prevents fatal NPE under Sable/Youer far-chunk bugs).
+Synthesizes a holder via updateChunkScheduling instead of crashing the dedicated server.
+'''
+
+[[mixins]]
+config="chunkholdersafe.mixins.json"
+
+[[dependencies.chunkholdersafe]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.chunkholdersafe]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
